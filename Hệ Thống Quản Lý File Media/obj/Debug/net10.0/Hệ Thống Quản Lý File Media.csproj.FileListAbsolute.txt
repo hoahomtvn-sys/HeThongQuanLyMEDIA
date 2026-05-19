@@ -1,0 +1,14 @@
+C:\Users\Admin\RiderProjects\Hệ Thống Quản Lý File Media\Hệ Thống Quản Lý File Media\bin\Debug\net10.0\Hệ Thống Quản Lý File Media.exe
+C:\Users\Admin\RiderProjects\Hệ Thống Quản Lý File Media\Hệ Thống Quản Lý File Media\bin\Debug\net10.0\Hệ Thống Quản Lý File Media.deps.json
+C:\Users\Admin\RiderProjects\Hệ Thống Quản Lý File Media\Hệ Thống Quản Lý File Media\bin\Debug\net10.0\Hệ Thống Quản Lý File Media.runtimeconfig.json
+C:\Users\Admin\RiderProjects\Hệ Thống Quản Lý File Media\Hệ Thống Quản Lý File Media\bin\Debug\net10.0\Hệ Thống Quản Lý File Media.dll
+C:\Users\Admin\RiderProjects\Hệ Thống Quản Lý File Media\Hệ Thống Quản Lý File Media\bin\Debug\net10.0\Hệ Thống Quản Lý File Media.pdb
+C:\Users\Admin\RiderProjects\Hệ Thống Quản Lý File Media\Hệ Thống Quản Lý File Media\obj\Debug\net10.0\Hệ Thống Quản Lý File Media.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\RiderProjects\Hệ Thống Quản Lý File Media\Hệ Thống Quản Lý File Media\obj\Debug\net10.0\Hệ Thống Quản Lý File Media.AssemblyInfoInputs.cache
+C:\Users\Admin\RiderProjects\Hệ Thống Quản Lý File Media\Hệ Thống Quản Lý File Media\obj\Debug\net10.0\Hệ Thống Quản Lý File Media.AssemblyInfo.cs
+C:\Users\Admin\RiderProjects\Hệ Thống Quản Lý File Media\Hệ Thống Quản Lý File Media\obj\Debug\net10.0\Hệ Thống Quản Lý File Media.csproj.CoreCompileInputs.cache
+C:\Users\Admin\RiderProjects\Hệ Thống Quản Lý File Media\Hệ Thống Quản Lý File Media\obj\Debug\net10.0\Hệ Thống Quản Lý File Media.dll
+C:\Users\Admin\RiderProjects\Hệ Thống Quản Lý File Media\Hệ Thống Quản Lý File Media\obj\Debug\net10.0\refint\Hệ Thống Quản Lý File Media.dll
+C:\Users\Admin\RiderProjects\Hệ Thống Quản Lý File Media\Hệ Thống Quản Lý File Media\obj\Debug\net10.0\Hệ Thống Quản Lý File Media.pdb
+C:\Users\Admin\RiderProjects\Hệ Thống Quản Lý File Media\Hệ Thống Quản Lý File Media\obj\Debug\net10.0\Hệ Thống Quản Lý File Media.genruntimeconfig.cache
+C:\Users\Admin\RiderProjects\Hệ Thống Quản Lý File Media\Hệ Thống Quản Lý File Media\obj\Debug\net10.0\ref\Hệ Thống Quản Lý File Media.dll
